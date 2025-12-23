@@ -1,0 +1,133 @@
+.dorm-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.dorm-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.dorm-card-image {
+  height: 200px;  
+  overflow: hidden;
+}
+
+.dorm-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.dorm-card:hover .dorm-card-image img {
+  transform: scale(1.05);
+}
+
+.dorm-card-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f1f1f1;
+  color: #888;
+}
+
+.dorm-card-content {
+  padding: 20px;
+}
+
+.dorm-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #213448;
+}
+
+.dorm-card-price {
+  font-size: 16px;
+  font-weight: 500;
+  color: #547792;
+  margin-bottom: 10px;
+}
+
+.dorm-card-amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.dorm-card-badge {
+  background-color: #ECEFCA;
+  color: #213448;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.dorm-card-distance {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #547792;
+  margin-bottom: 15px;
+}
+
+.dorm-card-icon {
+  margin-right: 5px;
+}
+
+.dorm-card-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dorm-card-button {
+  display: inline-block;
+  background-color: #547792;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dorm-card-button:hover {
+  background-color: #213448;
+  text-decoration: none;
+  color: white;
+}
+
+.dorm-card-button.edit {
+  background-color: #94B4C1;
+  color: #213448;
+}
+
+.dorm-card-button.edit:hover {
+  background-color: #ECEFCA;
+  color: #213448;
+}
+
+.dorm-card-button.delete {
+  background-color: #ff5252;
+  color: white;
+}
+
+.dorm-card-button.delete:hover {
+  background-color: #ff0000;
+}
+
+.dorm-card-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}

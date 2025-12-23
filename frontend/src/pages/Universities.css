@@ -1,0 +1,25 @@
+
+.universities-page {
+  padding: 40px 0;
+}
+
+.universities-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 38px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.universities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 28px;
+}
+
+@media (max-width: 900px) {
+  .universities-grid {
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 14px;
+  }
+}

@@ -1,0 +1,132 @@
+
+.university-card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border: 2px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  min-height: 280px;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+.university-card.available {
+  border-color: #8E9196;
+}
+
+.university-card.available:hover {
+  transform: translateY(-5px);
+  border-color: #6b6e73;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.university-card.coming-soon {
+  filter: none;
+}
+
+.university-card-image {
+  height: 180px;
+  width: 100%;
+  overflow: hidden;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  background: #f9f7f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.university-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: filter 0.25s;
+}
+
+.university-card-no-image {
+  width: 100%;
+  height: 100%;
+  color: #8E9196;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.university-card-content {
+  flex: 1;
+  padding: 20px 18px 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.university-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #221F26;
+  margin-bottom: 0;
+}
+
+.university-card-location {
+  color: #8E9196;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.university-card-badges {
+  margin-top: 2px;
+}
+
+.university-card-badge {
+  background-color: #f0f0f0;
+  color: #555;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  display: inline-block;
+}
+
+.available-badge {
+  background: #8E9196;
+  color: #fff;
+}
+
+.coming-soon-badge {
+  background: #bbb;
+  color: #fff;
+}
+
+.university-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(34, 31, 38, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  border-radius: 8px;
+  text-shadow: 0 2px 8px #221F26;
+  z-index: 2;
+  pointer-events: none;
+}
+
+@media (max-width: 900px) {
+  .university-card-content {
+    padding: 14px 10px 10px 10px;
+    gap: 5px;
+  }
+  .university-card-image {
+    height: 120px;
+  }
+}
+

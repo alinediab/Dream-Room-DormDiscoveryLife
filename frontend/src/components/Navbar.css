@@ -1,0 +1,96 @@
+
+.navbar {
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px 0;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo a {
+  font-size: 24px;
+  font-weight: 700;
+  color: #213448;
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar-link {
+  color: #547792;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar-link:hover {
+  color: #94B4C1;
+  text-decoration: none;
+}
+
+.admin-link {
+  background-color: #547792;
+  color: #ffff;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.admin-link:hover {
+  background-color: #213448;
+  color: #fff;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.navbar-username {
+  font-weight: 500;
+  color: #547792;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-badge {
+  background-color: #547792;;
+  color: #ffffff  ;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.navbar-logout {
+  background-color: transparent;
+  color: #547792;
+  border: 1px solid #547792;
+  padding: 5px 10px;
+  font-size: 14px;
+}
+
+.navbar-logout:hover {
+  background-color: #547792;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .navbar-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

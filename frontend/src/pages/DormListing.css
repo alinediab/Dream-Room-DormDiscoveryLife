@@ -1,0 +1,139 @@
+.dorm-listing {
+  padding: 40px 0;
+}
+
+.dorm-listing-loading, 
+.dorm-listing-error {
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #547792;
+}
+
+.dorm-listing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.header-content h1 {
+  font-size: 32px;
+  color: #213448;
+  margin-bottom: 10px;
+}
+
+.header-content p {
+  font-size: 18px;
+  color: #547792;
+}
+
+.dorm-filters {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.dorm-filters h2 {
+  font-size: 20px;
+  color: #213448;
+  margin-bottom: 15px;
+}
+
+.filter-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.filter-group {
+  flex: 1;
+  min-width: 250px;
+}
+
+.filter-group h3 {
+  font-size: 16px;
+  color: #213448;
+  margin-bottom: 15px;
+}
+
+.filter-checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.filter-checkbox input {
+  margin: 0;
+  width: auto;
+}
+
+.filter-checkbox span {
+  font-size: 14px;
+  color: #547792;
+}
+
+.filter-price {
+  display: flex;
+  gap: 15px;
+}
+
+.price-input {
+  flex: 1;
+}
+
+.price-input label {
+  display: block;
+  font-size: 14px;
+  color: #547792;
+  margin-bottom: 5px;
+}
+
+.price-input input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.dorm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.no-dorms {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  font-size: 16px;
+  color: #547792;
+}
+
+@media (max-width: 768px) {
+  .filter-form {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .filter-price {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
